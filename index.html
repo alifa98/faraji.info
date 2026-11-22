@@ -7,14 +7,16 @@ layout: default
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
   <title>Ali Faraji | Machine Learning Researcher</title>
   <meta name="description"
-    content="Ali Faraji's profile: A machine learning researcher with expertise in data science, trustworthy AI, and optimization. Discover his projects, publications, and insights." />
+    content="Ali Faraji's profile: A machine learning researcher with expertise in GenAI Risk Management, trustworthy AI, and optimization. Discover his projects, publications, and insights." />
   <meta name="author" content="Ali Faraji" />
   <link rel="canonical" href="https://faraji.info/" />
 
   <meta property="og:title" content="Ali Faraji - Profile" />
-  <meta property="og:description" content="Discover Ali Faraji's journey in Machine Learning, Data Science, and AI." />
+  <meta property="og:description"
+    content="Discover Ali Faraji's journey in Machine Learning, Data Science, Risk Management and AI." />
   <meta property="og:image" content="assets/ali-faraji-3-square.jpg" />
   <meta property="og:url" content="https://faraji.info/" />
   <meta property="og:type" content="website" />
@@ -22,10 +24,13 @@ layout: default
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Ali Faraji - Profile Page" />
   <meta name="twitter:description"
-    content="Explore the profile of Ali Faraji, an AI and Data Science expert with a focus on open-source initiatives and trustworthy AI." />
+    content="Explore the profile of Ali Faraji, a Machine Learning expert with a focus on GenAI Risk Management, trustworthy AI, and optimization." />
   <meta name="twitter:image" content="assets/ali-faraji-3-square.jpg" />
   <meta name="twitter:site" content="@AliFaraji312230" />
 
+  <!-- DaisyUI + Tailwind CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.24/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="minimal.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
     integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
@@ -72,6 +77,9 @@ layout: default
         ],
         "knowsAbout": [
           "Machine Learning",
+          "GenerativeAI",
+          "Risk Management",
+          "GenAI Risk Management",
           "Data Science",
           "Trustworthy AI",
           "Responsible AI",
@@ -94,101 +102,253 @@ layout: default
     </script>
 </head>
 
-<body>
-  <div class="container">
-    <header class="content">
-      <img src="assets/ali-faraji-3-square.jpg" alt="Ali Faraji, Machine Learning and Data Science Enthusiast"
-        title="Ali Faraji" class="profile-image" loading="lazy" />
-      <div>
-        <h1>Ali Faraji</h1>
-        <h2>MSc in Computer Science</h2>
-        <strong>BSc in Computer Engineering</strong> |
-        <strong>BSc in Mathematics and Its Applications</strong>
+<body class="bg-base-200 text-base-content">
+  <div class="page-shell">
+    <nav class="navbar bg-base-100 border border-base-300 rounded-2xl shadow-sm mb-6 px-4 min-h-14"
+      aria-label="Primary Navigation">
+      <div class="navbar-start">
+        <a href="/" class="btn btn-ghost btn-sm text-base font-bold tracking-tight px-2">faraji.info</a>
       </div>
-    </header>
+      <div class="navbar-end gap-1.5">
+        <a href="/" class="btn btn-ghost btn-sm" aria-current="page">Home</a>
+        <a href="https://blog.faraji.info/" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Blog</a>
+        <a href="links.html" class="btn btn-primary btn-sm gap-1.5">
+          <i class="fa-solid fa-compass" aria-hidden="true"></i>
+          <span>Apps &amp; Links</span>
+        </a>
+      </div>
+    </nav>
 
-    <aside class="social-icons" aria-label="Social Media Links">
-      <a href="https://www.linkedin.com/in/alifaraji98/" target="_blank" title="LinkedIn Profile" class="linkedin-btn"
-        aria-label="LinkedIn Profile">
-        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-      </a>
-      <a href="https://github.com/alifa98" target="_blank" title="GitHub Profile" class="github-btn"
-        aria-label="GitHub Profile">
-        <i class="fa-brands fa-github" aria-hidden="true"></i>
-      </a>
-      <a href="https://scholar.google.com/citations?user=HUGFaVAAAAAJ" target="_blank" title="Google Scholar Profile"
-        class="google-scholar-btn" aria-label="Google Scholar Profile">
-        <i class="fa-brands fa-google-scholar" aria-hidden="true"></i>
-      </a>
-      <a href="https://x.com/AliFaraji312230" target="_blank" title="Twitter Profile" class="x-platform-btn"
-        aria-label="Twitter Profile">
-        <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
-      </a>
-    </aside>
+    <div class="card bg-base-100 border border-base-300 shadow-sm mb-5 profile-card">
+      <div class="card-body p-6 sm:p-8">
+        <header class="profile-header">
+          <div class="avatar shrink-0">
+            <div class="w-28 rounded-full ring ring-primary/25 ring-offset-base-100 ring-offset-2">
+              <img src="assets/ali-faraji-3-square.jpg" alt="Ali Faraji, Machine Learning and Data Science Enthusiast"
+                title="Ali Faraji" class="profile-avatar" width="112" height="112" fetchpriority="high" />
+            </div>
+          </div>
 
-    <main>
-      <section id="about">
-        <h2>About Me</h2>
-        <p>
-          I'm Ali Faraji, a fervent Machine Learning enthusiast with a deep
-          appreciation for open-source initiatives and a keen interest in
-          Mathematics. My expertise spans data science, trustworthy AI, and
-          optimization. I'm passionate about contributing to the open-source
-          community and exploring the theoretical underpinnings of artificial
-          intelligence. (<a href="https://blog.faraji.info/about/">About Me Page</a>)
-        </p>
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
+              <h1 class="hero-name font-extrabold">Ali Faraji</h1>
+              <span class="badge badge-primary badge-outline font-semibold">MSc in Computer Science</span>
+            </div>
+
+            <div class="profile-degrees flex flex-wrap justify-center gap-2 pt-0.5">
+              <span class="badge badge-ghost gap-1.5 py-3 px-3 text-xs font-medium">
+                <i class="fa-solid fa-graduation-cap opacity-70" aria-hidden="true"></i>
+                BSc in Computer Engineering
+              </span>
+              <span class="badge badge-ghost gap-1.5 py-3 px-3 text-xs font-medium">
+                <i class="fa-solid fa-graduation-cap opacity-70" aria-hidden="true"></i>
+                BSc in Mathematics and Its Applications
+              </span>
+            </div>
+          </div>
+        </header>
+
+        <div class="divider my-3"></div>
+
+        <aside class="profile-actions flex flex-wrap items-center justify-center gap-2"
+          aria-label="Social Media and Public Key Links">
+          <a href="https://www.linkedin.com/in/alifaraji98/" target="_blank" rel="noopener"
+            class="btn btn-sm btn-ghost border border-base-300 gap-2" aria-label="LinkedIn Profile">
+            <i class="fa-brands fa-linkedin text-base text-[#0a66c2]" aria-hidden="true"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/alifa98" target="_blank" rel="noopener"
+            class="btn btn-sm btn-ghost border border-base-300 gap-2" aria-label="GitHub Profile">
+            <i class="fa-brands fa-github text-base" aria-hidden="true"></i>
+            <span>GitHub</span>
+          </a>
+          <a href="https://scholar.google.com/citations?user=HUGFaVAAAAAJ" target="_blank" rel="noopener"
+            class="btn btn-sm btn-ghost border border-base-300 gap-2" aria-label="Google Scholar Profile">
+            <i class="fa-brands fa-google-scholar text-base text-[#4285f4]" aria-hidden="true"></i>
+            <span>Scholar</span>
+          </a>
+          <a href="https://x.com/AliFaraji312230" target="_blank" rel="noopener"
+            class="btn btn-sm btn-ghost border border-base-300 gap-2" aria-label="Twitter Profile">
+            <i class="fa-brands fa-x-twitter text-base" aria-hidden="true"></i>
+            <span>X</span>
+          </a>
+          <a href="https://github.com/alifa98.gpg" target="_blank" rel="noopener"
+            class="btn btn-sm btn-ghost border border-base-300 gap-2" aria-label="GPG Public Keys">
+            <i class="fa-solid fa-key text-sm text-warning" aria-hidden="true"></i>
+            <span>GPG Key(s)</span>
+          </a>
+        </aside>
+      </div>
+    </div>
+
+    <main class="grid gap-5">
+      <!-- About Me -->
+      <section id="about" class="card bg-base-100 border border-base-300 shadow-sm">
+        <div class="card-body p-6">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="card-title section-heading">About Me</h2>
+            <a href="https://blog.faraji.info/about/" target="_blank" rel="noopener"
+              class="btn btn-ghost btn-xs gap-1 text-primary">
+              <span>About Me Page</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]" aria-hidden="true"></i>
+            </a>
+          </div>
+          <p class="text-base-content/80 leading-relaxed">
+            I'm Ali Faraji, a machine learning scientist working on generative AI, risk management, and trustworthy AI.
+            With a background in mathematics and optimization, I apply theoretical AI research to practical governance
+            to improve the safety and reliability of AI systems. Outside of my core work, I try tocontribute to
+            open-source communities.
+          </p>
+        </div>
       </section>
 
-      <section id="contact">
-        <h2>Contact</h2>
-        <p>Feel free to reach out via:</p>
-        <ul>
-          <li>Email: <a href="mailto:ali@faraji.info">ali@faraji.info</a></li>
-          <li>
-            IEEE CS related emails:
-            <a href="mailto:ali@computer.org">ali@computer.org</a>
-          </li>
-        </ul>
+      <!-- Contact -->
+      <section id="contact" class="card bg-base-100 border border-base-300 shadow-sm">
+        <div class="card-body p-6">
+          <h2 class="card-title section-heading">Contact</h2>
+          <p class="text-sm text-base-content/70 mb-2">Feel free to reach out via:</p>
+          <div class="flex flex-wrap gap-2.5">
+            <a href="mailto:ali@faraji.info" class="btn btn-sm btn-outline border-base-300 font-normal gap-2">
+              <i class="fa-regular fa-envelope text-primary" aria-hidden="true"></i>
+              <span>Personal: <strong class="font-medium">ali@faraji.info</strong></span>
+            </a>
+            <a href="mailto:ali@computer.org" class="btn btn-sm btn-outline border-base-300 font-normal gap-2">
+              <i class="fa-regular fa-paper-plane text-secondary" aria-hidden="true"></i>
+              <span>IEEE CS: <strong class="font-medium">ali@computer.org</strong></span>
+            </a>
+          </div>
+        </div>
       </section>
 
-      <section id="skills-interests">
-        <h2>Skills & Interests</h2>
-        <ul>
-          <li>
-            <strong>Keywords:</strong> Open-Source/Weight, Machine Learning,
-            Trustworthy AI, Responsible AI, Machine Learning Theory, Game
-            Theory, Graph Theory, Optimization.
-          </li>
-          <li><strong>Research Focus:</strong> Machine Un/Learning</li>
-        </ul>
+      <!-- Skills & Interests -->
+      <section id="skills-interests" class="card bg-base-100 border border-base-300 shadow-sm">
+        <div class="card-body p-6 gap-4">
+          <h2 class="card-title section-heading">Skills &amp; Interests</h2>
+
+          <div role="note" class="alert bg-base-200/70 border border-base-300 py-3 px-4">
+            <i class="fa-solid fa-microscope text-primary" aria-hidden="true"></i>
+            <span class="text-sm"><strong>Research Focus:</strong> Machine Un/Learning & Model Validation</span>
+          </div>
+
+          <ul class="tag-list" aria-label="Keywords">
+            <li class="badge badge-outline py-3 px-3.5 text-xs font-medium">Open-Source/Weight</li>
+            <li class="badge badge-outline py-3 px-3.5 text-xs font-medium">Trustworthy AI</li>
+            <li class="badge badge-outline py-3 px-3.5 text-xs font-medium">Responsible AI</li>
+            <li class="badge badge-outline py-3 px-3.5 text-xs font-medium">Machine Learning Theory</li>
+            <li class="badge badge-outline py-3 px-3.5 text-xs font-medium">Game Theory</li>
+            <li class="badge badge-outline py-3 px-3.5 text-xs font-medium">Risk Management</li>
+            <li class="badge badge-outline py-3 px-3.5 text-xs font-medium">Graph Theory</li>
+            <li class="badge badge-outline py-3 px-3.5 text-xs font-medium">Optimization</li>
+            <li class="badge badge-outline py-3 px-3.5 text-xs font-medium">GenAI</li>
+          </ul>
+        </div>
       </section>
 
-      <section id="blog-publications">
-        <h2>Recent Blog Posts</h2>
-        <p>
-          Recent posts published on my
-          <a href="https://blog.faraji.info/">Blog</a>
-        </p>
-        {% for post in site.data.feed %}
-        <ul>
-          <li>
-            <a href="{{ post.link }}" target="_blank">{{ post.title }}</a><br> <small>{{ post.published | date: "%b %-d, %Y" }}</small>
-
-          </li>
-        </ul>
-        {% endfor %}
+      <!-- Recent Blog Posts -->
+      <section id="blog-publications" class="card bg-base-100 border border-base-300 shadow-sm">
+        <div class="card-body p-6">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <h2 class="card-title section-heading">Recent Blog Posts</h2>
+            <a href="https://blog.faraji.info/" target="_blank" rel="noopener"
+              class="btn btn-ghost btn-xs gap-1 text-primary">
+              <span>Visit Blog</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]" aria-hidden="true"></i>
+            </a>
+          </div>
+          <ul class="grid gap-2.5 list-none p-0 m-0">
+            {% for post in site.data.feed %}
+            <li
+              class="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 p-3.5 rounded-xl bg-base-200/60 hover:bg-base-200 border border-base-300/60 transition-colors">
+              <a href="{{ post.link }}" target="_blank" rel="noopener"
+                class="font-medium hover:text-primary transition-colors">
+                {{ post.title }}
+              </a>
+              <small class="badge badge-ghost badge-sm font-mono shrink-0">
+                {{ post.published | date: "%b %-d, %Y" }}
+              </small>
+            </li>
+            {% endfor %}
+          </ul>
+        </div>
       </section>
 
-      <section id="links">
-        <h2>Links</h2>
-        <p>Here are some useful links to explore more</p>
-        <ul>
-          <li>
-            <a href="/h3xplorer" target="_blank">Hexplorer</a>: A tool for exploring and visualizing hexagonal grids.
-          </li>
-        </ul>
+      <!-- Apps, Games & Tools Preview -->
+      <section id="links" class="card bg-base-100 border border-base-300 shadow-sm">
+        <div class="card-body p-6">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="card-title section-heading">Apps, Games &amp; Tools</h2>
+            <a href="links.html" class="btn btn-ghost btn-xs gap-1 text-primary">
+              <span>View directory</span>
+              <i class="fa-solid fa-arrow-right text-[10px]" aria-hidden="true"></i>
+            </a>
+          </div>
+          <p class="text-sm text-base-content/70 mb-2">
+            Some vibe coded apps (or off-the-shelf deployed instances) or tools that I have built for fun. This is just
+            some highlights you can see the full list in the <a href="links.html" class="text-primary">directory</a>.
+          </p>
+
+          <div class="card-grid">
+            <article class="card bg-base-200/50 border border-base-300 hover:border-primary hover:shadow-md p-4 gap-2">
+              <header class="flex items-center justify-between gap-2">
+                <h3 class="font-bold text-base">
+                  <a href="https://busted-app.faraji.info/" target="_blank" rel="noopener" class="card-link">Busted!</a>
+                </h3>
+                <span class="badge badge-primary badge-sm badge-outline">Game</span>
+              </header>
+              <p class="text-xs text-base-content/75 flex-grow">
+                This is a game for social gathering, it is a multi-player game that can be played with a group of
+                friends or even strangers. ;)
+              </p>
+              <footer class="flex items-center justify-between text-xs font-mono text-base-content/60 pt-1">
+                <span>busted-app.faraji.info</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </footer>
+            </article>
+
+            <article class="card bg-base-200/50 border border-base-300 hover:border-primary hover:shadow-md p-4 gap-2">
+              <header class="flex items-center justify-between gap-2">
+                <h3 class="font-bold text-base">
+                  <a href="/game/spy/" class="card-link">Find the Imposter</a>
+                </h3>
+                <span class="badge badge-secondary badge-sm badge-outline">Game</span>
+              </header>
+              <p class="text-xs text-base-content/75 flex-grow">
+                Pass-and-play social deduction party game for friends and groups, no internet or installation needed. ;)
+              </p>
+              <footer class="flex items-center justify-between text-xs font-mono text-base-content/60 pt-1">
+                <span>faraji.info/game/spy</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </footer>
+            </article>
+
+            <!-- <article class="card bg-base-200/50 border border-base-300 hover:border-primary hover:shadow-md p-4 gap-2">
+              <header class="flex items-center justify-between gap-2">
+                <h3 class="font-bold text-base">
+                  <a href="/h3xplorer/" class="card-link">H3xplorer</a>
+                </h3>
+                <span class="badge badge-accent badge-sm badge-outline">Tool</span>
+              </header>
+              <p class="text-xs text-base-content/75 flex-grow">
+                A tool for exploring, editing, and visualizing Uber H3 hexagonal grids.
+              </p>
+              <footer class="flex items-center justify-between text-xs font-mono text-base-content/60 pt-1">
+                <span>faraji.info/h3xplorer</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </footer>
+            </article> -->
+          </div>
+        </div>
       </section>
     </main>
+
+    <!-- DaisyUI Footer -->
+    <footer
+      class="footer bg-base-100 border border-base-300 rounded-2xl p-4 mt-6 flex flex-wrap items-center justify-between text-xs text-base-content/70">
+      <span>&copy; Ali Faraji</span>
+      <a href="links.html" class="link link-hover text-primary font-medium">
+        Explore all subdomains &amp; projects &rarr;
+      </a>
+    </footer>
   </div>
 </body>
 
