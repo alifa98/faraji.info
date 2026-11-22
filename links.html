@@ -1,0 +1,212 @@
+---
+layout: default
+---
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Apps, Games, and Tools | Ali Faraji</title>
+  <meta name="description"
+    content="Directory of subdomains, web games, interactive tools, and projects hosted on faraji.info by Ali Faraji." />
+  <meta name="author" content="Ali Faraji" />
+  <link rel="canonical" href="https://faraji.info/links.html" />
+
+  <!-- DaisyUI + Tailwind CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.24/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="minimal.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Standard Favicon -->
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon-180x180.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192x192.png" />
+  <link rel="icon" type="image/png" sizes="128x128" href="assets/favicon-128x128.png" />
+</head>
+
+<body class="bg-base-200 text-base-content">
+  <div class="page-shell">
+    <!-- DaisyUI Navbar -->
+    <nav class="navbar bg-base-100 border border-base-300 rounded-2xl shadow-sm mb-6 px-4 min-h-14"
+      aria-label="Primary Navigation">
+      <div class="navbar-start">
+        <a href="/" class="btn btn-ghost btn-sm text-base font-bold tracking-tight px-2">faraji.info</a>
+      </div>
+      <div class="navbar-end gap-1.5">
+        <a href="/" class="btn btn-ghost btn-sm">Home</a>
+        <a href="https://blog.faraji.info/" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Blog</a>
+        <a href="links.html" class="btn btn-primary btn-sm gap-1.5" aria-current="page">
+          <i class="fa-solid fa-compass" aria-hidden="true"></i>
+          <span>Apps &amp; Links</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Page Header Card -->
+    <header class="card bg-base-100 border border-base-300 shadow-sm mb-6">
+      <div class="card-body p-6 sm:p-8 gap-2">
+        <div class="breadcrumbs text-xs text-base-content/60 p-0">
+          <ul>
+            <li><a href="/">faraji.info</a></li>
+            <li>Directory</li>
+          </ul>
+        </div>
+        <h1 class="hero-name font-extrabold">Directory: Some stuff that I've made</h1>
+        <p class="text-base-content/75 text-sm sm:text-base">
+          A collection of stuff hosted on
+          <code class="kbd kbd-xs">faraji.info</code>.
+        </p>
+      </div>
+    </header>
+
+    <main class="space-y-6">
+      <!-- Games -->
+      <section aria-labelledby="cat-games">
+        <div class="divider divider-start text-xs font-bold uppercase tracking-wider text-base-content/60 mb-4">
+          <span id="cat-games"><i class="fa-solid fa-gamepad mr-1.5" aria-hidden="true"></i>Games</span>
+        </div>
+        <div class="card-grid">
+          <article
+            class="card bg-base-100 border border-base-300 shadow-sm hover:border-secondary hover:shadow-md p-5 gap-2.5">
+            <header class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base">
+                <a href="/game/spy/" class="card-link">Find the Imposter (Spy)</a>
+              </h3>
+              <span class="badge badge-secondary badge-sm badge-outline">Party Game</span>
+            </header>
+            <p class="text-sm text-base-content/75 flex-grow">
+              Mobile-friendly social deduction party game where players ask questions to uncover the spy among them. No
+              internet or installation needed, but you have to be able to load the page somehow :) (1000+ words)
+            </p>
+            <footer
+              class="flex items-center justify-between text-xs font-mono text-base-content/60 pt-2 border-t border-base-200">
+              <span>faraji.info/game/spy/</span>
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </footer>
+          </article>
+          <article
+            class="card bg-base-100 border border-base-300 shadow-sm hover:border-primary hover:shadow-md p-5 gap-2.5">
+            <header class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base">
+                <a href="https://busted-app.faraji.info/" target="_blank" rel="noopener" class="card-link">Busted!</a>
+              </h3>
+              <span class="badge badge-primary badge-sm badge-outline">Party Game</span>
+            </header>
+            <p class="text-sm text-base-content/75 flex-grow">
+              Everyone joins a created room where questions are raffled and answered quickly. Most questions are
+              multiple-choice, and there is a 30% chance that the answers will be revealed in each round :) (Play at
+              your own risk!) (The question are Generated by AI and 18+ ones are from Grok, Hahaha.)
+            </p>
+            <footer
+              class="flex items-center justify-between text-xs font-mono text-base-content/60 pt-2 border-t border-base-200">
+              <span>busted-app.faraji.info</span>
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Tools & Utilities -->
+      <section aria-labelledby="cat-tools">
+        <div class="divider divider-start text-xs font-bold uppercase tracking-wider text-base-content/60 mb-4">
+          <span id="cat-tools"><i class="fa-solid fa-screwdriver-wrench mr-1.5" aria-hidden="true"></i>Tools &amp;
+            Utilities</span>
+        </div>
+        <div class="card-grid">
+          <article
+            class="card bg-base-100 border border-base-300 shadow-sm hover:border-accent hover:shadow-md p-5 gap-2.5">
+            <header class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base">
+                <a href="/h3xplorer/" class="card-link">H3xplorer</a>
+              </h3>
+              <span class="badge badge-accent badge-sm badge-outline">Geospatial</span>
+            </header>
+            <p class="text-sm text-base-content/75 flex-grow">
+              Interactive map tool for creating, editing, and visualizing hexagonal grids using Uber's H3
+              geo-coordinates.
+            </p>
+            <footer
+              class="flex items-center justify-between text-xs font-mono text-base-content/60 pt-2 border-t border-base-200">
+              <span>faraji.info/h3xplorer/</span>
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </footer>
+          </article>
+
+          <article
+            class="card bg-base-100 border border-base-300 shadow-sm hover:border-accent hover:shadow-md p-5 gap-2.5">
+            <header class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base">
+                <a href="/tools/workout-viz/" class="card-link">Workout GPX Replay</a>
+              </h3>
+              <span class="badge badge-accent badge-sm badge-outline">Visualization</span>
+            </header>
+            <p class="text-sm text-base-content/75 flex-grow">
+              Cinematic 3D terrain flyover and telemetry visualizer for GPX workout like runs or bike rides. It is a
+              little bit not robust to noisy one although I tried to implement some filters. (let me know if you have
+              any suggestions :D)
+            </p>
+            <footer
+              class="flex items-center justify-between text-xs font-mono text-base-content/60 pt-2 border-t border-base-200">
+              <span>faraji.info/tools/workout-viz/</span>
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </footer>
+          </article>
+
+          <!-- <article
+            class="card bg-base-100 border border-base-300 shadow-sm hover:border-accent hover:shadow-md p-5 gap-2.5">
+            <header class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base">
+                <a href="/prompts/" class="card-link">Prompt Templates</a>
+              </h3>
+              <span class="badge badge-accent badge-sm badge-outline">Utility</span>
+            </header>
+            <p class="text-sm text-base-content/75 flex-grow">
+              Quick-reference collection of reusable prompt templates for brainstorming, summarization, and writing.
+            </p>
+            <footer
+              class="flex items-center justify-between text-xs font-mono text-base-content/60 pt-2 border-t border-base-200">
+              <span>faraji.info/prompts/</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </footer>
+          </article> -->
+
+          <article
+            class="card bg-base-100 border border-base-300 shadow-sm hover:border-accent hover:shadow-md p-5 gap-2.5">
+            <header class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base">
+                <a href="/snowflake.html" class="card-link">Tor Snowflake Proxy</a>
+              </h3>
+              <span class="badge badge-info badge-sm badge-outline">Privacy</span>
+            </header>
+            <p class="text-sm text-base-content/75 flex-grow">
+              Browser-based Tor Snowflake volunteer proxy widget helping censored users access the open internet. If you
+              can run some snowflake instances on your cheap server or some Conduit Relays for Psiphon that would be a
+              great contribution to the free world. Even your Raspberry Pi can be used for this purpose.
+            </p>
+            <footer
+              class="flex items-center justify-between text-xs font-mono text-base-content/60 pt-2 border-t border-base-200">
+              <span>faraji.info/snowflake.html</span>
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </footer>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- DaisyUI Footer -->
+    <footer
+      class="footer bg-base-100 border border-base-300 rounded-2xl p-4 mt-8 flex flex-wrap items-center justify-between text-xs text-base-content/70">
+      <span>&copy; Ali Faraji</span>
+      <a href="/" class="link link-hover text-primary font-medium">&larr; Back to profile</a>
+    </footer>
+  </div>
+</body>
+
+</html>

@@ -1,93 +1,135 @@
-body,
-html {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    height: 100%;
-    justify-content: center;
-    align-items: center;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
-    color: #333;
-    background-attachment: fixed;
+/* Custom modern CSS utilities & progressive enhancements complementing DaisyUI */
+:root {
+  --accent-light: #0284c7;
+  --accent-dark: #38bdf8;
+  --accent: var(--accent-light);
+
+  @media (prefers-color-scheme: dark) {
+    --accent: var(--accent-dark);
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --accent: light-dark(var(--accent-light), var(--accent-dark));
+  }
+
+  color-scheme: light dark;
+  accent-color: var(--accent);
 }
 
-.container {
-    max-width: 600px;
-    margin: 5pt auto;
-    padding: 2em;
-    background: rgba(255, 255, 255, 0.8);
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+body {
+  min-block-size: 100dvh;
+  -webkit-font-smoothing: antialiased;
 }
 
-.content{
-    text-align: center;
+.page-shell {
+  inline-size: 100%;
+  max-inline-size: 800px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+  padding-block: clamp(1.25rem, 4vw, 3rem);
 }
 
-p {
-    font-size: 1.2em;
-    text-align: justify;
+/* Container query for the profile hero card */
+.profile-card {
+  container: profile / inline-size;
 }
 
-.profile-image {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    margin-bottom: 1em;
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: safe center;
+  text-align: center;
+  gap: 1.25rem;
 }
 
-header.content {
-    display: flex;
-    align-items: center; /* Vertically aligns items */
-    gap: 15px; /* Adds space between the image and the text */
-    padding: 0 0 10pt 0;
+@container profile (inline-size > 500px) {
+  .profile-header {
+    flex-direction: row;
+    text-align: start;
+    align-items: safe center;
+    gap: 1.5rem;
+  }
+
+  .profile-degrees,
+  .profile-actions {
+    justify-content: flex-start;
+  }
 }
 
-@media (max-width: 600px) {
-    header.content {
-        flex-direction: column; /* Stacks items vertically */
-        align-items: center; /* Center-aligns content */
-        text-align: center; /* Centers text in the header */
-    }
+.profile-avatar {
+  display: block;
+  inline-size: 112px;
+  block-size: 112px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 9999px;
 }
 
-header.content h1, header.content h2, header.content strong, header.content p {
-    margin: 2pt; /* Removes default margins from text elements */
+.hero-name {
+  font-size: clamp(1.6rem, 1.2rem + 1.5vw, 2.25rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
-
-.social-icons {
-    text-align: center;
+.section-heading {
+  font-size: clamp(1.1rem, 1rem + 0.4vw, 1.3rem);
+  letter-spacing: -0.01em;
 }
 
-.social-icons a {
-    color: #555; /* Adjust color as needed */
-    font-size: 32px;
-    text-decoration: none;
-    transition: color 0.3s;
+/* Balanced tag wrapping */
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-.github-btn:hover {
-    color: #6e5494;
+/* Responsive card grid with stretched primary link */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  inline-size: 100%;
 }
 
-.x-platform-btn:hover {
-    color: #1f1e1e
+article.card {
+  container: card / inline-size;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
-.instagram-btn:hover {
-    color: #e1306c;
+article.card:has(a.card-link) {
+  position: relative;
 }
 
-.google-scholar-btn:hover {
-    color: #4285f4;
+article.card a.card-link {
+  text-decoration: none;
 }
 
-.youtube-btn:hover {
-    color: #CC0000;
+article.card a.card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
 }
 
-.linkedin-btn:hover {
-    color: #006699;
+article.card a.card-link:focus-visible {
+  outline: none;
+}
+
+article.card:has(a.card-link:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+article.card:has(a.card-link:hover) {
+  transform: translateY(-2px);
+}
+
+article.card:has(a.card-link) a:not(.card-link),
+article.card:has(a.card-link) button {
+  position: relative;
+  z-index: 1;
 }
